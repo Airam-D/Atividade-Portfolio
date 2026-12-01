@@ -82,8 +82,8 @@ export const skillGroups = [{
 
 export const contactLinks = [{
         label: 'E-mail',
-        displayValue: 'cole-aqui-seu-email@exemplo.com',
-        href: 'mailto:cole-aqui-seu-email@exemplo.com',
+        displayValue: 'davillaairam@gmail.com',
+        href: 'mailto:davillaairam@gmail.com',
         external: false,
     },
     {
